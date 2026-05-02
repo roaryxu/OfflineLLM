@@ -1,0 +1,15 @@
+{
+    "base_dir": "C:\\path\\to\\OfflineLLM",
+    "data_directory": "C:\\path\\to\\OfflineLLM\\data",
+    "embedding_model_path": "C:\\path\\to\\OfflineLLM\\models\\bge-m3",
+    "model_path": "C:\\path\\to\\OfflineLLM\\models\\google_gemma-3-4b-it-Q4_K_M.gguf",
+    "persist_directory": "C:\\path\\to\\OfflineLLM\\chroma_db",
+    "n_gpu_layers": -1,
+    "embedding_device": "cuda",
+    "n_ctx": 4096,
+    "max_tokens": 8000,
+    "system_prompt": "Read through the context provided and answer from that knowledge only.",
+    "max_sources": 50,
+    "chunk_size": 500,
+    "chunk_overlap": 100
+}

@@ -1,0 +1,20 @@
+venv/
+__pycache__/
+.pytest_cache/
+*.whl
+.env
+.gemini/
+
+# Private Data & Config
+data/
+config.json
+
+# Local Models & Binaries
+models/
+llama.zip
+*.exe
+*.dll
+llama_cpp
+
+# Vector Store
+chroma_db/
